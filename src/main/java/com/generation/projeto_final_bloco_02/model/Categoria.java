@@ -23,9 +23,6 @@ public class Categoria {
     @Size(max = 500, message = "O atributo descrição não pode ultrapassar 500 caracteres.")
     private String descricao;
 
-    
-    public Categoria() {
-    }
 
     public Categoria(Long id, String nome, String descricao) {
         this.id = id;
